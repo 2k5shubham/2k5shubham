@@ -90,7 +90,7 @@ A selection of projects I have built, contributed to, or am currently developing
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,c,bash&theme=dark" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,c&theme=dark" alt="Programming languages" />
 </p>
 
 ### Backend, Frameworks & APIs
