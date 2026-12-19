@@ -39,43 +39,43 @@ I build scalable backend systems, full-stack applications, and practical product
 
 ## 🧩 Featured Projects
 
-A selection of projects that represent the kind of systems and products I enjoy building.
+A selection of projects I have built, contributed to, or am currently developing.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://doorvapublication.com">Doorva Publication</a></h3>
-      <p>Academic research publishing platform. My current focus is building and improving its publishing website and submission experience.</p>
-      <p><a href="https://github.com/2k5shubham/DoorvaPublication"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat&logo=github" alt="Source code" /></a> <a href="https://doorvapublication.com"><img src="https://img.shields.io/badge/Live_Site-Visit-2EA44F?style=flat&logo=googlechrome&logoColor=white" alt="Live site" /></a></p>
+      <h3>📚 <a href="https://doorvapublication.com/">Doorva Publication</a></h3>
+      <p>My current project: an academic research publishing platform, focused on journal discovery, manuscript submissions, and publication workflows.</p>
+      <p><a href="https://github.com/2k5shubham/DoorvaPublication"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat&logo=github" alt="Source code" /></a> <a href="https://doorvapublication.com/"><img src="https://img.shields.io/badge/Live_Site-Visit-2EA44F?style=flat&logo=googlechrome&logoColor=white" alt="Live site" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/2k5shubham/tradementor">TradeMentor</a></h3>
-      <p>Trading-focused full-stack application with market data workflows, real-time communication, and containerized deployment.</p>
-      <p><img src="https://img.shields.io/badge/Repository-Public-2EA44F?style=flat&logo=github" alt="Public repository" /></p>
+      <p>A trading-focused full-stack platform with market-data workflows, real-time communication, and containerized deployment.</p>
+      <p><a href="https://github.com/2k5shubham/tradementor"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github" alt="TradeMentor repository" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🌍 <a href="https://github.com/2k5shubham/travel-trek-website">Travel Trek</a></h3>
-      <p>Full-stack travel and tourism booking platform with Razorpay payments, weather updates, maps, and booking workflows.</p>
-      <p><img src="https://img.shields.io/badge/Repository-Public-2EA44F?style=flat&logo=github" alt="Public repository" /></p>
+      <p>A full-stack travel and tourism booking platform with Razorpay payments, weather updates, maps, and booking workflows.</p>
+      <p><a href="https://github.com/2k5shubham/travel-trek-website"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github" alt="Travel Trek repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧪 <a href="https://github.com/2k5shubham/ghostbyte">GhostByte</a></h3>
-      <p>Rust-based project exploring binary data and low-level systems programming.</p>
-      <p><img src="https://img.shields.io/badge/Repository-Public-2EA44F?style=flat&logo=github" alt="Public repository" /></p>
+      <p>A Rust project exploring binary data and low-level systems programming.</p>
+      <p><a href="https://github.com/2k5shubham/ghostbyte"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github" alt="GhostByte repository" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔬 <a href="https://github.com/2k5shubham/paperlens">PaperLens</a></h3>
-      <p>Python project focused on research-paper workflows and document analysis.</p>
-      <p><img src="https://img.shields.io/badge/Repository-Public-2EA44F?style=flat&logo=github" alt="Public repository" /></p>
+      <h3>📴 <a href="https://github.com/2k5shubham/offline-learn">Offline-Learn</a></h3>
+      <p>An offline-first learning platform built for low-connectivity environments. The project won Hackathon Raptors and received a $1,000 award.</p>
+      <p><a href="https://github.com/2k5shubham/offline-learn"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github" alt="Offline-Learn repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⛓️ <a href="https://github.com/2k5shubham/CulturalExchange-Aptos">CulturalExchange Aptos</a></h3>
-      <p>A blockchain-oriented project built around the Aptos ecosystem.</p>
-      <p><img src="https://img.shields.io/badge/Repository-Public-2EA44F?style=flat&logo=github" alt="Public repository" /></p>
+      <h3>🌱 <a href="https://github.com/2k5shubham/gardencli">Garden CLI</a></h3>
+      <p>An interactive CLI that transforms repository metadata into ASCII plant visualizations, with repository analysis and developer-focused dashboards.</p>
+      <p><a href="https://github.com/2k5shubham/gardencli"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat&logo=github" alt="Garden CLI repository" /></a></p>
     </td>
   </tr>
 </table>
