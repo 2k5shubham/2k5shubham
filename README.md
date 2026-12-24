@@ -27,8 +27,7 @@ I build scalable backend systems, full-stack applications, and practical product
 
 ## 🚀 About Me
 
-- 🌐 **Portfolio:** [shubhamchaudhary.work](https://shubhamchaudhary.work)
-- 🔭 **Currently building:** [Doorva Publication](https://doorvapublication.com) — a platform for academic research publishing.
+- 🌐 **Portfolio:** [shubhamchaudhary.work](https://shubhamchaudhary.work).
 - 💻 **I work with:** Java, JavaScript, TypeScript, Node.js, NestJS, React, MongoDB, Redis, and SQL.
 - ⚙️ **Interested in:** Backend engineering, API design, system design, real-time applications, and cloud deployment.
 - 🌱 **Currently learning:** Advanced system design, backend architecture, and cloud/DevOps practices.
