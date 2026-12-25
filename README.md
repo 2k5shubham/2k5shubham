@@ -2,7 +2,7 @@
 
 # Hey there, I'm Shubham Chaudhary 👋
 
-### Backend & Full-Stack Developer · Software Engineer · Builder
+### Full-Stack Developer · Software Engineer · Builder
 
 I build scalable backend systems, full-stack applications, and practical products — from APIs and real-time services to cloud-deployed platforms.
 
